@@ -1,0 +1,40 @@
+# ============================================================
+# Plan A：文本 / 索引 / 小图入库；大体积媒体按 sidecar 直链按需下载
+# 约定：存档素材的旁车 JSON（url/bytes/page）与 thumb/frame 小图必须保留
+# ============================================================
+
+# ---- 原始素材媒体（每个 S* 目录只留 json / thumb / frame）----
+Test/**/archive/S*/*.mp4
+Test/**/archive/S*/*.webm
+Test/**/archive/S*/*.mov
+Test/**/archive/S*/*.mkv
+
+# ---- 分析/预览中间产物（可由脚本重建）----
+Test/**/archive/_preview/
+Test/**/archive/_sheets/
+Test/**/_silent.mp4
+Test/**/ref_source.mp4
+Test/**/vs_reference.mp4
+Test/**/planB_10s模拟剪辑/*.mp4
+Test/**/_g_*.jpg
+
+# ---- 音频底稿（可用 ffmpeg 重新抽取）----
+Test/**/*.wav
+Workspace-LLM/*.m4a
+
+# ---- 参考长视频（可再下载；答案与分析结论已入库）----
+Test/**/星河追梦*.mp4
+
+# ---- LLM 工作区媒体（脚本与 json 入库，帧序列不入库）----
+Workspace-LLM/frames/
+Workspace-LLM/sheets/
+Workspace-LLM/*.mp4
+
+# ---- 通用 ----
+__pycache__/
+*.pyc
+*.pyo
+.qoder/
+.DS_Store
+Thumbs.db
+*.tmp

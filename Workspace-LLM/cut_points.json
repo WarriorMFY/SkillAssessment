@@ -1,0 +1,50 @@
+{
+  "exam": "Exam-001",
+  "video": {
+    "title": "谨以此曲致敬中国航天事业追梦人——混剪凌霄戍卫主题BGM《星河追梦》",
+    "bv": "BV18NF9zUEq3",
+    "uploader": "YSming_",
+    "duration_s": 224.095,
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "codec": "AV1 (视频) / AAC (音频)",
+    "downloaded_formats": "100024+30280 已合并为 xinghe_zhuimeng_full.mp4"
+  },
+  "window": "[0.000s, 10.000s) 帧 0~299 (30fps)",
+  "method": [
+    "PySceneDetect ContentDetector(阈值27/15) + AdaptiveDetector",
+    "ffmpeg scene 检测(阈值0.08与0.02) showinfo/metadata 双跑",
+    "OpenCV 逐帧灰度MAD+P95+RGB直方图相关性全序列扫描",
+    "淡出/淡入区逐帧平均亮度曲线",
+    "切点前后±5帧拼图人工目检(contact sheet)"
+  ],
+  "boundaries": [
+    {"id": 1, "t_frame": 3, "t_seconds": 0.10, "type": "hard_cut", "evidence": "MAD=81.5, ffmpeg scene=0.100"},
+    {"id": 2, "t_frame": 100, "t_seconds": 3.333, "type": "hard_cut", "evidence": "MAD=47.6, ffmpeg scene=3.333"},
+    {"id": 3, "t_frame": 130, "t_seconds": 4.333, "type": "hard_cut", "evidence": "MAD=46.9, ffmpeg scene=4.333"},
+    {"id": 4, "t_frame": 159, "t_seconds": 5.300, "type": "hard_cut", "evidence": "MAD=43.0, ffmpeg scene=5.300"},
+    {"id": 5, "t_frame": 207, "t_seconds": 6.900, "type": "dip_to_black_fade", "evidence": "平均亮度 6.53s=12.7 → 6.77-6.87s=0.45(纯黑) → 6.90s 新画面出现; ffmpeg scene=6.900"},
+    {"id": 6, "t_frame": 276, "t_seconds": 9.200, "type": "hard_cut", "evidence": "MAD=71.2, ffmpeg scene=9.200"}
+  ],
+  "shots": [
+    {"no": 1, "start": 0.000, "end": 0.103, "frames": "0-2 (3帧)", "duration_s": 0.10, "content": "片头标题「星河追梦」：荒漠星球地表+航天员剪影+书法字"},
+    {"no": 2, "start": 0.100, "end": 3.330, "frames": "3-99", "duration_s": 3.23, "content": "太空轨道看地球日出：地球晨昏线、耀斑、云层漂移、飞行器掠过"},
+    {"no": 3, "start": 3.333, "end": 4.330, "frames": "100-129", "duration_s": 1.00, "content": "蓝色地球(海洋+云系)特写，空间站亮点移动"},
+    {"no": 4, "start": 4.333, "end": 5.297, "frames": "130-158", "duration_s": 0.97, "content": "空间站舱体外景(可见中国国旗)，随地球背景缓慢漂移"},
+    {"no": 5, "start": 5.300, "end": 6.867, "frames": "159-206", "duration_s": 1.57, "content": "空间站T字构型剪影+地球晨昏线日落余晖；6.5s起淡出，6.77-6.87s黑场"},
+    {"no": 6, "start": 6.900, "end": 9.197, "frames": "207-275", "duration_s": 2.30, "content": "发射塔架与待发火箭，淡入；尾段烟云翻涌，出现字幕「一个民族」"},
+    {"no": 7, "start": 9.200, "end": 10.000, "frames": "276-299+", "duration_s": "0.80+ (延续至10.233s才切走)", "content": "火箭点火升空：橙色尾焰、发射塔、翻滚云雾"}
+  ],
+  "answer": {
+    "shots_in_first_10s": 7,
+    "transitions_in_first_10s": 6,
+    "hard_cuts": 5,
+    "soft_transitions": 1,
+    "soft_transition_desc": "约6.65-6.90s 淡出至黑场再淡入(黑场过渡)"
+  },
+  "notes": [
+    "0.00-0.10s 片头标题仅3帧(0.1s)，易被误认为片头整体，但0.10s处MAD=81.5为全片最强硬切之一，须计为独立镜头",
+    "第7镜头在10.0s处未结束，下一个切点在10.233s(全帧MAD=97.3)，不计入前10秒",
+    "若按'切点(刀数)'口径而非'镜头数'口径，答案为6个切分点"
+  ]
+}

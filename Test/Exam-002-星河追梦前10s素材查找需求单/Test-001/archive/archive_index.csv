@@ -1,0 +1,35 @@
+﻿镜号,文件,分辨率,时长s,体积MB,评级,备注,来源
+S1,Apollo 15 Never Been on a Ride like this Before.mp4,640x360,299.0,54.8,C,航拍发射场;B-roll,NASA-API
+S1,GSFC_20171211_RIS4E_m12788_Kilbourne.mp4,640x360,229.1,19.6,C,访谈;排除,NASA-API
+S1,NASA_Apollo_11_moonwalk_montage_720p.mp4,640x360,120.2,23.0,B-,S1最佳;取100-106s,NASA
+S1,WC_Apollo_17_EVA_NASA_webm.webm,758x559,452.7,76.7,C,舱口特写为主;排除,Commons
+S2,WC_Earth_solar_array_timelapse_webm.webm,1920x1080,12.1,6.7,A-,S2最佳;加耀斑,Commons
+S2,WC_PIA26203_Mars_HorizonViews_OdysseyTHEMIS_20230509_webm.webm,4096x2560,83.2,15.2,C,火星地平线;可转S1环境,Commons
+S2,ksc_071005_114_hire-16.mp4,320x212,181.3,11.9,C,访谈节目;排除,NASA-API
+S3,WC_Hurricane_Erin_Seen_From_International_Space_Station_8_19_20.webm,1920x1080,190.7,14.8,A-,S3最佳,Commons
+S4,WC_Russian_Spacewalk_56_Nov_23_2022_jsc2022m000274_Russian_Spac.webm,1280x720,237.0,160.1,B+,S4最佳真实舱外,Commons
+S4,jsc2020m001420_Russian_Spacewalk_47_Animation_MP4.mp4,640x360,186.9,35.4,B,S4次选CG,NASA-API
+S5,JPL-20231122-MARSODf-0001-Mars Report Odyssey November 2023.mp4,640x360,128.5,23.2,C,火星报告节目;排除,NASA-API
+S5,WC_Gerst_Earth_Timelapses_2017_1080p.webm,1920x1080,357.8,154.6,B,"S5最佳;剪影+星空,裁顶8%去角标",Commons
+S5,WC_ISS_Lunar_Transit_NHQ201903160004_webm.webm,2128x2128,3.6,33.5,C,S5剪影元素(副),Commons
+S5,WC_ISS_Solar_Transit_NHQ201612170023_animated_webm.webm,640x652,6.4,5.2,C,S5剪影元素,Commons
+S6,WC_Rainbows_and_rocket_engine_webm.webm,1920x1080,140.1,44.5,B,S6最佳;白天转夜,Commons
+S6,ksc_040805_rtf_rollout.mp4,320x212,92.1,7.5,C,整期节目;排除,NASA-API
+S7,WC_Archivo_1969_M_nica_en_los_preparativos_del_lanzamiento_del_Apol.webm,1920x1080,264.4,67.0,C,黑白档案+台标;排除,Commons
+S7,WC_Artemis_II_High_Speed_Launch_Imagery_KSC_20260401_MH_CSH01_0001_.webm,3840x2160,71.0,93.5,A-,S7最佳4K,Commons
+S7,art002m1200912237_SAJ-Jettison.mp4,600x480,134.0,25.2,C,舷窗视角;排除,NASA-API
+S1,S1_preview.mp4,640x360,6.00,0.3,G,预剪样片,本地产物
+S2,S2_preview.mp4,1920x1080,4.00,2.1,G,预剪样片,本地产物
+S2b,S2b_sunrise_preview.mp4,1920x928,6.00,6.2,G,预剪样片,本地产物
+S3,S3_preview.mp4,1920x1080,3.99,1.1,G,预剪样片,本地产物
+S4,S4_preview.mp4,1280x720,4.00,2.2,G,预剪样片,本地产物
+S5,S5_preview.mp4,1920x928,8.00,6.4,G,预剪样片,本地产物
+S6,S6_preview.mp4,1920x1080,4.00,2.8,G,预剪样片,本地产物
+S7,S7_preview.mp4,1920x1080,5.99,5.8,G,预剪样片,本地产物
+S2,S2_239.mp4,1920x1080,4.00,1.6,G,2.39遮幅版,本地产物
+S2b,S2b_sunrise_239.mp4,1920x1080,6.00,5.4,G,2.39遮幅版,本地产物
+S3,S3_239.mp4,1920x1080,3.99,0.8,G,2.39遮幅版,本地产物
+S4,S4_239.mp4,1920x1080,4.00,2.9,G,2.39遮幅版,本地产物
+S5,S5_239.mp4,1920x1080,8.00,4.9,G,2.39遮幅版,本地产物
+S6,S6_239.mp4,1920x1080,4.00,2.1,G,2.39遮幅版,本地产物
+S7,S7_239.mp4,1920x1080,5.99,3.8,G,2.39遮幅版,本地产物
