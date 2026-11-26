@@ -38,3 +38,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.tmp
+
+# ---- 原始素材缓存（不入库，见 AGENTS.md）----
+Material/
