@@ -22,8 +22,8 @@ Test/**/_g_*.jpg
 Test/**/*.wav
 Workspace-LLM/*.m4a
 
-# ---- 参考长视频（可再下载；答案与分析结论已入库）----
-Test/**/星河追梦*.mp4
+# ---- 参考长视频（可再下载；复刻成片等交付物仍入库）----
+Test/**/星河追梦.mp4
 
 # ---- LLM 工作区媒体（脚本与 json 入库，帧序列不入库）----
 Workspace-LLM/frames/
@@ -41,3 +41,25 @@ Thumbs.db
 
 # ---- 原始素材缓存（不入库，见 AGENTS.md）----
 Material/
+
+# ---- 考试中间工作目录（源片 / 抽帧 / 试剪，不入库）----
+Test/**/_work/src/
+Test/**/_work/**/*.webm
+Test/**/_work/**/*.mp4
+Test/**/_work/**/*.m4s
+Test/**/_work/**/*.jpg
+Test/**/_work/**/*.png
+
+# ---- LLM 工作区媒体与抽帧（脚本 / json / md 入库，媒体不入库）----
+Workspace-LLM/**/*.mp4
+Workspace-LLM/**/*.webm
+Workspace-LLM/**/*.m4s
+Workspace-LLM/**/*.jpg
+Workspace-LLM/**/*.png
+Workspace-LLM/**/*.zip
+Workspace-LLM/_untracked.txt
+Workspace-LLM/_tracked.txt
+
+# ---- 凭证 / 会话文件（严禁入库）----
+bili_cookies*.txt
+*.cookies.txt

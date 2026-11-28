@@ -1,0 +1,23 @@
+shot,file,ref_range,source,license,resolution,in_point_s,duration_s,grade
+M01,M01_shenzhou_wave.mp4,194.40-195.27,神舟十二发射全过程,CC BY 4.0,1920x1080,7.6,1.2,A-
+M02,M02_crowd_wave.mp4,195.27-196.37,神舟十二发射全过程（欢送近景）,CC BY 4.0,1920x1080,12.0,1.2,A-
+M03,M03_wang_closeup.mp4,196.37-198.10,王浩泽访谈,CC BY 4.0,1920x1080,6.3,1.8,B+
+M04,M04_wang_side.mp4,198.10-199.40,NASA Peggy Whitson SuitUp,PD,1280->1920,14.0,1.4,A-
+M05,M05_male_interview.mp4,199.40-200.14,神舟十二发射全过程（进舱段）,CC BY 4.0,1920x1080,24.0,1.0,B+
+M06,M06_corridor_line.mp4,200.14-201.10,神舟十二发射全过程（室外队列）,CC BY 4.0,1920x1080,17.6,1.1,A-
+M07,M07_whitesuit_walk.mp4,201.10-202.07,CFT Crew Walkout,PD,1280x720,16.2,0.9,B+
+M08,M08_three_walk.mp4,202.07-203.53,Crew-13 Walkout,PD,3840->1920,22.4,1.5,B+
+M09,M09_wang_group.mp4,203.53-204.60,王浩泽访谈（近景）,CC BY 4.0,1920x1080,0.5,1.2,B+
+M10,M10_crew_wave.mp4,204.60-205.13,CFT Crew Walkout,PD,1280x720,15.8,0.7,B+
+M11,M11_capsule_land.mp4,205.13-206.03,Artemis II Parachutes Splashdown,PD,1642x920,1.8,1.0,A-
+M12,M12_plume.mp4,206.03-207.10,神舟十二发射全过程（点火喷焰）,CC BY 4.0,1920x1080,35.6,1.1,B+
+M13,M13_shenzhou_orbit.mp4,207.10-208.44,神舟十二发射全过程,CC BY 4.0,1920x1080,56.6,1.4,A-
+M14,M14_solarwing_earth.mp4,208.44-210.50,NASA GoPro EVA,PD,1280->1920,1925.0,2.1,A-
+M15,M15_canadarm_earth.mp4,210.50-211.47,SAGE III Animation,PD,854x480,17.8,1.0,A-
+M16,M16_cupola_earth.mp4,211.47-212.87,Station Tour Cupola,PD,1280x720,55.0,1.5,A-
+M17,M17_struct_earth.mp4,212.87-215.47,NASA GoPro EVA,PD,1280->1920,384.0,2.6,A-
+M18,M18_flag_room.mp4,215.47-216.77,王浩泽访谈（合影段）,CC BY 4.0,1920x1080,34.6,1.2,B-
+M19,M19_eva_arm.mp4,216.77-217.90,SAGE III Animation,PD,854x480,32.3,1.2,A-
+M20,M20_moon_boot.mp4,217.90-219.77,Apollo 16 Rover Traverse,PD,1440x1080,98.0,1.9,B+
+M21,M21_moon_wide.mp4,219.77-224.07,Apollo 16 Rover Traverse,PD,1440x1080,55.0,4.3,A-
+M22,M22_endcard.mp4,-,自制黑卡,自制,1920x1080,0,1.0,B

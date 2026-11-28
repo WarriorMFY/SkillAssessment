@@ -1,0 +1,8 @@
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/tmp/b3.mp4'
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/clips/S2_前10s逐镜_BV1S34y1Y7Lf_5.600s_3.233s.mp4'
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/clips/S3_前10s逐镜_BV1RAJ16iE29_30.000s_1.000s.mp4'
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/clips/S4_前10s逐镜_BV1y8411G7PN_91.000s_0.967s.mp4'
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/clips/S5_前10s逐镜_BV1y8411G7PN_95.000s_1.567s.mp4'
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/tmp/b1.mp4'
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/clips/S6_前10s逐镜_BV1y8411G7PN_29.500s_2.300s.mp4'
+file 'F:/AgentWorkArea/SkillAssessment/Workspace-LLM/exam008/deliver/clips/S7_前10s逐镜_BV1y8411G7PN_42.000s_0.800s.mp4'

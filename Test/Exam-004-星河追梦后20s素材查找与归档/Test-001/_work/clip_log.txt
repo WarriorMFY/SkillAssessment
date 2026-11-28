@@ -1,0 +1,16 @@
+OK	S08	S08_orbit.webm	124	2	0MB
+OK	S09	S09_night.webm	2	2	1.2MB
+OK	S10	S10b_milkyway_zoom.webm	6	2	1.6MB
+OK	S11	S08b_earth_solar.webm	8	2	0.7MB
+OK	S12	S12_women_goddard.webm	30	2	0.6MB
+OK	S13	S13_landsat_encap.webm	20	2	0.7MB
+OK	S14	S14_sentinel_array.webm	30	2	0.5MB
+OK	S15	S15_interview_m.webm	20	2	0.3MB
+OK	S16	S16b_russian_spacewalk.webm	66	2.5	0.3MB
+OK	S17	S17_janez_interview.webm	40	2	0.7MB
+OK	S18	S18_parachute_drop.webm	8	2	0.2MB
+OK	S19	S19_parachutes_home.webm	20	2	0.4MB
+OK	S20	S19_parachutes_home.webm	60	2	0.2MB
+OK	S21	S21_cleanroom.webm	10	2	0.6MB
+OK	S22	S13_landsat_encap.webm	50	2	0.8MB
+OK	S24	S24_apollo4_1967.webm	24	3	0MB
