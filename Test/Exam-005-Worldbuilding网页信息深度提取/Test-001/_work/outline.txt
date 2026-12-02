@@ -1,0 +1,71 @@
+﻿# Introduction (1685 words)
+# Physics (476 words)
+# Cosmology (12603 words)
+    - The Galaxy
+    - Doing It The Easy Way
+    - The Primary Star
+    - Solar Power Density
+      - Bolometric Luminosity
+      - Stellar Mass
+      - Stellar Diameter
+    - The Solar System
+      - Planet Names
+      - Habitability
+      - Solar System Regions
+        - Tidal Locking
+        - Habitable Zones from Stephen Dole
+        - Alternate Habitable Zone Calculation
+        - Alien Habitable Zones
+        - Behind The Equations
+# Geography (20176 words)
+    - Planet Orbit
+      - Orbital Distance
+      - Planetary Year
+      - Apparent Size of Sun
+    - Planet Proper
+      - Density, Radius, Mass, Surface Gravity
+      - Planetary Temperature
+      - Sun Color
+      - Escape Velocity
+      - Distance to Horizon
+      - Planetary Atmosphere
+      - Axial Tilt and Planetary Day
+      - Temperature Latitudes
+      - Wind Latitudes
+      - Planet Geography
+      - Planet Climate
+      - Planetary Maps
+      - Satellites and Rings
+# Natives Flora and Fauna (621 words)
+# Culture (4982 words)
+# Extreme Examples (10829 words)
+    - Mesklin
+    - Rocheworld
+    - STATEMENT OF DR. PHILIPSON
+    - BARNARD STAR DATA
+    - Barnard Planetary System
+    - Rocheworld
+    - STATEMENT OF DR. JOEL WINNERS
+    - Rocheworld Ocean
+    - Rocheworld Aliens
+    - Uller and Niflheim
+  - Introduction
+  - Dr. John D. Clark
+    - THE SILICONE WORLD
+    - 1. THE STAR AND ITS MOST IMPORTANT PLANET
+    - 2. SOLAR MOVEMENT AS SEEN FROM ULLER
+    - 3. CHEMISTRY AND GEOLOGY OF ULLER
+    - 4. ANIMAL LIFE
+    - 5. PLANT LIFE
+  - II
+  - THE FLUORINE PLANET
+    - 1. THE STAR AND PLANET
+    - 2. ATMOSPHERE
+    - 3. SOIL AND GEOLOGY
+    - 4. THE WATERS UNDER THE EARTH
+    - 5. PLANTS AND PLANT METABOLISM
+    - 6. ANIMALS AND ANIMAL METABOLISM
+    - 7. EFFECT ON INTRUDING ITEMS
+    - 8. WHY GO THERE?
+# Suggested Reading (718 words)
+# Suggested Links (15 words)
